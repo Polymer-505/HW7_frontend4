@@ -2,10 +2,9 @@
   "name": "homework7",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "parcel src/index.html",
+    "start": "parcel src/index.html",
     "build": "parcel build src/index.html"
   },
   "keywords": [],
@@ -15,7 +14,6 @@
   "devDependencies": {
     "handlebars": "^4.7.9",
     "parcel": "^2.16.4",
-    "parcel-transformer-hbs": "^1.0.4",
-    "parcel-plugin-handlebars-precompile": "^1.0.2"
+    "parcel-transformer-hbs": "^1.0.4"
   }
 }
